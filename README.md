@@ -20,4 +20,4 @@ brew tap matthewod11-stack/tools
 brew install matthewod11-stack/tools/ghostty-ai-themes
 ```
 
-See [ghostty-ai-themes](https://github.com/matthewod11-stack/ghostty-ai-themes) for details.
+See [ghostty-ai-themes](https://github.com/matthewod11-stack/tools-ghostty-ai-themes) for details.
